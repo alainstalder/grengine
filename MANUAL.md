@@ -1145,7 +1145,7 @@ I am not aware of something similar for the Maven Grape engine) set:
   </ivysettings>
 ```
 (Submitted as [[GROOVY-12640]](https://issues.apache.org/jira/browse/GROOVY-12640)
-in early November 2026 and already fixed and merged, will be in Groovy 6.0.1.
+and fixed in Groovy 6.0.1.
 Note that if Ivy hangs forever, so do Grengine Groovy compilations that use Grape,
 hence this fix is also useful for Grengine operation.)
 
@@ -1501,8 +1501,7 @@ always surprises in practice.
 * Groovy 6.0.0 with the Maven Grape engine:
   `@Grab` in scripts only works with `Grengine.Grape.activate()`
   (but should normally not be used without that anyway).
-  Reported as [[GROOVY-12458]](https://issues.apache.org/jira/browse/GROOVY-12458),
-  which is already fixed and planned to be included in Groovy 6.0.1.
+  Reported as [[GROOVY-12458]](https://issues.apache.org/jira/browse/GROOVY-12458) and fixed in Groovy 6.0.1.
 
 ### Grengine 4
 
